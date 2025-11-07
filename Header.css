@@ -1,0 +1,83 @@
+.header {
+  display: flex;
+  align-items: center;
+  background-color: #131921;
+  color: white;
+  padding: 10px 20px;
+  height: 60px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+.header__logo a {
+  color: #FFA41C;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.header__search {
+  display: flex;
+  flex: 1;
+  margin: 0 20px;
+}
+
+.header__searchInput {
+  height: 40px;
+  padding: 10px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.header__searchButton {
+  background-color: #FFA41C;
+  border: none;
+  padding: 0 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 4px 4px 0;
+}
+
+.header__searchButton svg {
+  font-size: 1.2rem;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+}
+
+.header__navLink {
+  display: flex;
+  flex-direction: column;
+  margin: 0 15px;
+  cursor: pointer;
+}
+
+.header__navLink span {
+  font-size: 0.8rem;
+}
+
+.header__navLink strong {
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.header__cart {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.header__cart svg {
+  font-size: 1.5rem;
+  margin-right: 5px;
+}

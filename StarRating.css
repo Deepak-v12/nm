@@ -1,0 +1,20 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.star-rating__stars {
+  color: #FFA41C;
+}
+
+.star-rating__reviews {
+  margin-left: 8px;
+  font-size: 0.9rem;
+  color: #007185;
+  text-decoration: none;
+}
+
+.star-rating__reviews:hover {
+    text-decoration: underline;
+}
